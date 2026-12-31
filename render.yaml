@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: mednexus-ai
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: DATABASE_PATH
+        value: /data/mednexus.db
+      - key: SERVE_STATIC
+        value: "true"
+    disk:
+      name: mednexus-data
+      mountPath: /data
+      sizeGB: 1

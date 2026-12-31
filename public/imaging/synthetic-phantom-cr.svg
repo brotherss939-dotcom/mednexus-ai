@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" fill="#111827"/>
+  <rect x="32" y="32" width="192" height="192" fill="#1f2937" stroke="#fbbf24" stroke-width="3"/>
+  <path d="M64 180 L96 120 L128 160 L160 96 L192 140" stroke="#f59e0b" stroke-width="4" fill="none"/>
+  <circle cx="128" cy="128" r="20" fill="none" stroke="#f87171" stroke-width="3"/>
+  <text x="128" y="244" text-anchor="middle" fill="#94a3b8" font-size="11">SYNTHETIC PHANTOM CR — DEMO ONLY</text>
+</svg>
